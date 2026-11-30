@@ -593,8 +593,9 @@ proxies:
   udp: true
 proxy-groups:
 - name: PROXY
-  type: url-test
+  type: select
   proxies:
+  - n0606
   - n0066
   - n0067
   - n0071
@@ -603,7 +604,6 @@ proxy-groups:
   - n0600
   - n0601
   - n0604
-  - n0606
   - n0608
   - n0609
   - n0610
@@ -658,10 +658,6 @@ proxy-groups:
   - p_ermaozi
   - p_chengaopan
   - p_ripao
-  url: https://www.gstatic.com/generate_204
-  interval: 300
-  tolerance: 80
-  lazy: false
 - name: AUTO
   type: url-test
   proxies:
@@ -726,7 +722,7 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
-  lazy: false
+  lazy: true
   use: *id001
 rules:
 - DOMAIN-SUFFIX,jsdelivr.net,DIRECT
@@ -775,4 +771,3 @@ proxy-providers:
       enable: true
       url: https://www.gstatic.com/generate_204
       interval: 600
-secret: ''
