@@ -658,6 +658,8 @@ proxy-groups:
   - p_ermaozi
   - p_chengaopan
   - p_ripao
+  - p_peasoft
+  - p_barabama
 - name: AUTO
   type: url-test
   proxies:
@@ -767,6 +769,24 @@ proxy-providers:
     url: https://cdn.jsdelivr.net/gh/ripaojiedian/freenode@main/clash
     interval: 21600
     path: ./providers/p_ripao.yaml
+    health-check:
+      enable: true
+      url: https://www.gstatic.com/generate_204
+      interval: 600
+  p_peasoft:
+    type: http
+    url: https://cdn.jsdelivr.net/gh/peasoft/NoMoreWalls@master/list.yml
+    interval: 21600
+    path: ./providers/p_peasoft.yaml
+    health-check:
+      enable: true
+      url: https://www.gstatic.com/generate_204
+      interval: 600
+  p_barabama:
+    type: http
+    url: https://cdn.jsdelivr.net/gh/Barabama/FreeNodes@main/nodes/clashnode.yaml
+    interval: 21600
+    path: ./providers/p_barabama.yaml
     health-check:
       enable: true
       url: https://www.gstatic.com/generate_204
